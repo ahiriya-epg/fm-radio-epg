@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="Ahiriya-FM-EPG">
+  <channel id="tamilkuyilradio.in">
+    <display-name>Tamil Kuyil Radio</display-name>
+  </channel>
+  <programme start="20250802070000 +0530" stop="20250802090000 +0530" channel="tamilkuyilradio.in">
+    <title>Morning Devotional</title>
+    <desc>Live devotional songs and Tamil bhajans.</desc>
+  </programme>
+
+  <channel id="tamilfm894.in">
+    <display-name>Tamil FM 89.4</display-name>
+  </channel>
+  <programme start="20250802090000 +0530" stop="20250802110000 +0530" channel="tamilfm894.in">
+    <title>RJ Talk & Hits</title>
+    <desc>Live RJ session with Tamil movie hits.</desc>
+  </programme>
+</tv>
